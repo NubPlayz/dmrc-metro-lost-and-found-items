@@ -36,6 +36,33 @@
     "receiving_time": "14:22:00"
   },
   {
+    "id": 27574,
+    "item_name": "EARBUDS WITH",
+    "description": "CASE",
+    "quantity": "1",
+    "station": "SOUTH EXTENSION",
+    "receiving_date": "2026-12-11",
+    "receiving_time": "22:49:00"
+  },
+  {
+    "id": 27575,
+    "item_name": "BACKPACK BAG WITH",
+    "description": "USED CLOTHES, SLIPPER",
+    "quantity": "1",
+    "station": "TERMINAL 1-IGI AIRPORT",
+    "receiving_date": "2026-12-11",
+    "receiving_time": "20:45:00"
+  },
+  {
+    "id": 27579,
+    "item_name": "BAG WITH",
+    "description": "OLD CLOTHES",
+    "quantity": "1",
+    "station": "KASHMERE GATE",
+    "receiving_date": "2026-12-11",
+    "receiving_time": "21:50:00"
+  },
+  {
     "id": 27491,
     "item_name": "ANKLET",
     "description": "ANKLET",
@@ -115,6 +142,24 @@
     "station": "CENTRAL SECRETARIAT",
     "receiving_date": "2026-12-10",
     "receiving_time": "18:30:00"
+  },
+  {
+    "id": 27573,
+    "item_name": "BACKPACK BAG WITH",
+    "description": "USED CLOTHES, POWDER",
+    "quantity": "1",
+    "station": "SAROJINI NAGAR",
+    "receiving_date": "2026-12-10",
+    "receiving_time": "23:40:00"
+  },
+  {
+    "id": 27577,
+    "item_name": "WRIST WATCH",
+    "description": "WRIST WATCH",
+    "quantity": "1",
+    "station": "DWARKA MOR",
+    "receiving_date": "2026-12-10",
+    "receiving_time": "22:15:00"
   },
   {
     "id": 27475,
@@ -277,6 +322,33 @@
     "station": "KASHMERE GATE",
     "receiving_date": "2026-12-09",
     "receiving_time": "18:45:00"
+  },
+  {
+    "id": 27572,
+    "item_name": "DRAFTER SCALE WITH",
+    "description": "COVER",
+    "quantity": "1",
+    "station": "KASHMERE GATE",
+    "receiving_date": "2026-12-09",
+    "receiving_time": "13:11:00"
+  },
+  {
+    "id": 27576,
+    "item_name": "EARBUDS WITH",
+    "description": "CASE",
+    "quantity": "1",
+    "station": "TERMINAL 1-IGI AIRPORT",
+    "receiving_date": "2026-12-09",
+    "receiving_time": "20:45:00"
+  },
+  {
+    "id": 27580,
+    "item_name": "PAPER BOX WITH",
+    "description": "HORN",
+    "quantity": "1",
+    "station": "SIKANDERPUR",
+    "receiving_date": "2026-12-09",
+    "receiving_time": "15:00:00"
   },
   {
     "id": 27511,
@@ -3391,6 +3463,15 @@
     "station": "CHANDNI CHOWK",
     "receiving_date": "2026-11-13",
     "receiving_time": "21:20:00"
+  },
+  {
+    "id": 27578,
+    "item_name": "TROLLEY BAG WITH",
+    "description": "USED CLOTHES, PURSE, APRON,UMBRELLA, IRON",
+    "quantity": "1",
+    "station": "NEW DELHI (Yellow & Airport Line)",
+    "receiving_date": "2026-11-13",
+    "receiving_time": "18:40:00"
   },
   {
     "id": 27173,
@@ -199447,86 +199528,5 @@
     "station": "RITHALA",
     "receiving_date": "2022-09-19",
     "receiving_time": "14:00:00"
-  },
-  {
-    "id": 4939,
-    "item_name": "SPECTACLES WITH  COVER",
-    "description": "",
-    "quantity": null,
-    "station": "RITHALA",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "13:15:00"
-  },
-  {
-    "id": 4940,
-    "item_name": "BOTTLE",
-    "description": "",
-    "quantity": null,
-    "station": "RITHALA",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "13:00:00"
-  },
-  {
-    "id": 4941,
-    "item_name": "LUNCH BOX",
-    "description": "",
-    "quantity": null,
-    "station": "DASHRATHPURI",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "09:30:00"
-  },
-  {
-    "id": 4942,
-    "item_name": "LUNCH BOX",
-    "description": "",
-    "quantity": null,
-    "station": "MUNIRKA",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "20:50:00"
-  },
-  {
-    "id": 4943,
-    "item_name": "LUNCH BOX",
-    "description": "",
-    "quantity": null,
-    "station": "DWARKA-KAKROLA",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "23:55:00"
-  },
-  {
-    "id": 4945,
-    "item_name": "WATCH",
-    "description": "",
-    "quantity": null,
-    "station": "UTTAM NAGAR EAST",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "12:00:00"
-  },
-  {
-    "id": 4946,
-    "item_name": "POWER BANK",
-    "description": "",
-    "quantity": null,
-    "station": "DWARKA SECTOR - 14",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "09:45:00"
-  },
-  {
-    "id": 4949,
-    "item_name": "FLOWERS",
-    "description": "",
-    "quantity": null,
-    "station": "CHANDNI CHOWK",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "21:00:00"
-  },
-  {
-    "id": 4950,
-    "item_name": "SUIT",
-    "description": "",
-    "quantity": null,
-    "station": "CHANDNI CHOWK",
-    "receiving_date": "2022-09-19",
-    "receiving_time": "21:00:00"
   }
 ]
